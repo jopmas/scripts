@@ -12,7 +12,7 @@ Uso: python collect_status.py [-o estado.json]
 import argparse, glob, json, os, re, subprocess, sys
 
 ROOTS = ['/Volumes/Joao_Macedo/DB_tests_SVG', '/Volumes/Joao_Macedo/tests_rft', '/Volumes/Joao_Macedo/tests_svg',
-         '/Volumes/Joao_Macedo/db_testes/CORRECTED']
+         '/Volumes/Joao_Macedo/db_testes/CORRECTED_eqmlit']
 CLASSIC_ROOT, CLASSIC_TAB = ROOTS[-1], 'db_tests_classic'  # cenários dos scripts generate_input_files_db_*.py
 # Sem o HD (ex. no Mac mini), attplan.sh define ATTPLAN_HYPATIA_ONLY=1: os cenários vêm só dos jobs no hypatia
 HYPATIA_ONLY = os.environ.get('ATTPLAN_HYPATIA_ONLY') == '1'
