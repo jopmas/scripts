@@ -55,9 +55,9 @@ Termine com um resumo curto em português, em texto simples (sem tabelas): o que
 
 ## Exportação (obrigatória, sempre por último)
 
-Depois do resumo, leia de novo todas as abas, na ordem da planilha, cada uma até a última linha e a última coluna
-com dados, e escreva uma linha com exatamente @@EXPORT@@ seguida, na linha seguinte, de um único objeto JSON
-compacto (sem bloco de código, sem nada depois):
+Terminadas as escritas e antes de escrever o resumo, leia de novo todas as abas, na ordem da planilha, cada uma até
+a última linha e a última coluna com dados. Depois, em uma única mensagem final, escreva o resumo e, em seguida, uma
+linha com exatamente @@EXPORT@@ e, na linha seguinte, um único objeto JSON compacto (sem bloco de código, sem nada depois):
 {"sheets":[{"name":"<aba>","rows":[[<células da linha 1>],[<linha 2>],...]}]}
 Cada linha tem o mesmo número de células (complete com null). Cada célula é o valor (número como número,
 texto como texto, vazia → null). Um script lê esse JSON para salvar a cópia .xlsx no iCloud do usuário.
